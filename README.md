@@ -20,18 +20,18 @@ I build APIs, document search pipelines, background workers, and
 <p>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PrakashPalsaniya/PrakashPalsaniya/main/assets/contributions-total-dark.png?v=typography-2">
-  <img src="https://raw.githubusercontent.com/PrakashPalsaniya/PrakashPalsaniya/main/assets/contributions-total-light.png?v=typography-2" width="128" height="36" alt="645 contributions since Nov 2023">
+  <img src="https://raw.githubusercontent.com/PrakashPalsaniya/PrakashPalsaniya/main/assets/contributions-total-light.png?v=typography-2" width="128" height="36" alt="647 contributions since Nov 2023">
 </picture>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PrakashPalsaniya/PrakashPalsaniya/main/assets/contributions-year-dark.png?v=typography-2">
-  <img src="https://raw.githubusercontent.com/PrakashPalsaniya/PrakashPalsaniya/main/assets/contributions-year-light.png?v=typography-2" width="128" height="36" alt="434 contributions in the past 365 days">
+  <img src="https://raw.githubusercontent.com/PrakashPalsaniya/PrakashPalsaniya/main/assets/contributions-year-light.png?v=typography-2" width="128" height="36" alt="436 contributions in the past 365 days">
 </picture>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PrakashPalsaniya/PrakashPalsaniya/main/assets/contributions-recent-dark.png?v=typography-2">
-  <img src="https://raw.githubusercontent.com/PrakashPalsaniya/PrakashPalsaniya/main/assets/contributions-recent-light.png?v=typography-2" width="128" height="36" alt="58 contributions in the past 90 days">
+  <img src="https://raw.githubusercontent.com/PrakashPalsaniya/PrakashPalsaniya/main/assets/contributions-recent-light.png?v=typography-2" width="128" height="36" alt="60 contributions in the past 90 days">
 </picture>
 </p>
-<p><sub>Contributions since Nov 2023 · Updated 11 Dec 2026 ·
+<p><sub>Contributions since Nov 2023 · Updated 12 Dec 2026 ·
 <a href="https://github.com/PrakashPalsaniya?tab=overview">View activity ↗</a><br>
 Primary languages by public repository: JavaScript (9), C++ (3), Python (3), C (1). Forks excluded.</sub></p>
 
